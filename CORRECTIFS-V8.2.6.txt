@@ -1,0 +1,18 @@
+SHEARING FRANCE V8.2.6 — CORRECTIFS
+
+- Préparation d’icônes Android natives à partir du logo ATM fourni (assets/icon.png et assets/splash.png).
+- Le workflow GitHub génère maintenant les ressources Android avant la synchronisation Capacitor.
+- Ajout de la prise en charge d’un secret ANDROID_KEY_PASSWORD distinct ; si absent, le mot de passe du keystore est repris pour compatibilité.
+- Correction d’une erreur JavaScript dans le classement WORLD : la catégorie était lue avant son initialisation, ce qui pouvait empêcher l’affichage du classement.
+- Synchronisation des fichiers web dans www et alignement de la version du package.
+
+IMPORTANT : le classement WORLD reste calculé provisoirement à partir des victoires, podiums et concours validés. Le barème tennis-like (points par place et coefficients des concours) n’est pas encore activé : il doit être validé avant d’affecter des points officiels. Les points existants dans les résultats peuvent représenter des points techniques/jugement et ne sont pas réutilisés comme points de classement.
+
+BUILD : le workflow nécessite les secrets GitHub ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD et ANDROID_KEY_ALIAS. ANDROID_KEY_PASSWORD est facultatif si identique au mot de passe du keystore. La compilation Android réelle doit encore être lancée dans GitHub Actions ; ce ZIP n’est pas un APK compilé.
+
+
+CORRECTIF IMPORT IMAGE — V8.2.7
+- Suppression de l’attribut capture="environment" sur le sélecteur de feuille de résultats.
+- Android ouvre maintenant le sélecteur de médias/fichiers au lieu de forcer directement l’appareil photo.
+- Les captures d’écran enregistrées (PNG/JPG) peuvent être choisies depuis le téléphone.
+- Le traitement OCR existant est conservé.

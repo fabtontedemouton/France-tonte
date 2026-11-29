@@ -1,6 +1,6 @@
 {
-  "name": "Shearing France — ATM",
-  "short_name": "ATM",
+  "name": "Shearing France",
+  "short_name": "Shearing France",
   "description": "Compétitions, résultats et formations de tonte ovine",
   "start_url": "./index.html",
   "scope": "./",

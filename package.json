@@ -1,6 +1,6 @@
 {
   "name": "shearing-france-android",
-  "version": "6.3.0",
+  "version": "8.2.7",
   "private": true,
   "description": "Application Android Shearing France",
   "scripts": {
@@ -13,6 +13,7 @@
     "@capacitor/core": "^7.4.3"
   },
   "devDependencies": {
-    "@capacitor/cli": "^7.4.3"
+    "@capacitor/cli": "^7.4.3",
+    "@capacitor/assets": "^3.0.5"
   }
 }

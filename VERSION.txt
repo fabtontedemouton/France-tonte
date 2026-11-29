@@ -1,2 +1,3 @@
-Shearing France V8.2.3
-Base : V8.2.1 Supabase intégré + menu hamburger V8.2.2
+Shearing France V8.2.7
+Base : V8.2.5 — correctifs de stabilité WORLD et préparation des icônes Android natives.
+Le classement mondial reste provisoire : barème officiel de points à valider avant activation.

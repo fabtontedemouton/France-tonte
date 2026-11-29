@@ -164,8 +164,9 @@
   }
   function renderRanking() {
     if (!$("sfwWorldList")) return;
+    const category = $("sfwCategory").value || "all";
     const all = getRows(category), selectedCountry = $("sfwCountry").value || "all";
-    const query = norm($("sfwSearch").value), category = $("sfwCategory").value || "all";
+    const query = norm($("sfwSearch").value);
     const countries = [...new Set(all.map(x => x.country))].sort();
     $("sfwCountry").innerHTML = '<option value="all">'+tr("Tous les pays","All countries")+'</option>' +
       countries.map(x => '<option value="'+esc(x)+'">'+esc(x)+'</option>').join("");
